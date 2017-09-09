@@ -9,7 +9,8 @@
     "pack": "npm run build && build --dir",
     "postinstall": "install-app-deps && npm run ffmpeg",
     "prepush": "npm run test",
-    "ffmpeg": "node scripts/download-ffmpeg.js"
+    "ffmpeg": "node scripts/download-ffmpeg.js",
+    "preinstall": "node preinstall.js"
   },
   "devDependencies": {
     "babel-plugin-transform-es2015-modules-commonjs": "6.24.1",
